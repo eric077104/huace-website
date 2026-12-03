@@ -14,6 +14,15 @@ export const solutions: Solution[] = [
   { name: "AI Marketing Workflow", label: "AI 行銷流程", parts: "AI 工具＋流程設計＋教育訓練", desc: "將工具放進實際工作流程，讓團隊能持續運用。" }
 ];
 
+export const partners = [
+  { name: "中華電信", file: "chunghwa-telecom.png", tag: "電信通訊", shape: "std", width: 184, height: 60 },
+  { name: "小林髮廊", file: "kobayashi-hair.png", tag: "連鎖美髮", shape: "wide", tone: "light", width: 200, height: 53 },
+  { name: "怡客咖啡", file: "ikari-coffee.png", tag: "連鎖咖啡", shape: "std", width: 184, height: 65 },
+  { name: "財團法人臺灣海洋保育與漁業永續基金會", file: "tocfs.png", tag: "海洋保育", shape: "ultrawide", tone: "light", width: 226, height: 36 },
+  { name: "華冠文理補習班", file: "huaguan.png", tag: "文理教育", shape: "square", width: 72, height: 68 },
+  { name: "巴哥來了", file: "bago.png", tag: "網路行銷", shape: "round", width: 58, height: 58 },
+] as const;
+
 export const cases: CaseStudy[] = [{ slug: "case-placeholder", name: "案例內容準備中", category: "精選案例", tags: ["Strategy", "Content"], description: "案例將於取得公開授權並確認專案內容後更新。", placeholder: true }];
 export const categories = ["品牌策略", "內容與創意", "成效行銷", "AI 與數位應用"];
 export const articles: Article[] = [{ slug: "insights-coming-soon", title: "Insights 內容準備中", category: "品牌策略", excerpt: "文章將於內容確認後發布。", publishedAt: "2026-11-19", body: "" }];

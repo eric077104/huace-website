@@ -15,12 +15,11 @@ export const solutions: Solution[] = [
 ];
 
 export const partners = [
-  { name: "中華電信", file: "chunghwa-telecom.png", tag: "電信通訊", shape: "std", width: 184, height: 60 },
-  { name: "小林髮廊", file: "kobayashi-hair.png", tag: "連鎖美髮", shape: "wide", tone: "light", width: 200, height: 53 },
-  { name: "怡客咖啡", file: "ikari-coffee.png", tag: "連鎖咖啡", shape: "std", width: 184, height: 65 },
-  { name: "財團法人臺灣海洋保育與漁業永續基金會", file: "tocfs.png", tag: "海洋保育", shape: "ultrawide", tone: "light", width: 226, height: 36 },
-  { name: "華冠文理補習班", file: "huaguan.png", tag: "文理教育", shape: "square", width: 72, height: 68 },
-  { name: "巴哥來了", file: "bago.png", tag: "網路行銷", shape: "round", width: 58, height: 58 },
+  { name: "小林髮廊", file: "kobayashi-hair.png", tag: "連鎖美髮", shape: "wide", tone: "light", width: 200, height: 53, href: "https://www.instagram.com/showlin7116/", ariaLabel: "前往小林髮廊 Instagram（開新分頁）" },
+  { name: "怡客咖啡", file: "ikari-coffee.png", tag: "連鎖咖啡", shape: "std", width: 184, height: 65, href: "https://www.instagram.com/ikari_official_tw/", ariaLabel: "前往怡客咖啡 Instagram（開新分頁）" },
+  { name: "財團法人臺灣海洋保育與漁業永續基金會", file: "tocfs.png", tag: "海洋保育", shape: "ultrawide", tone: "light", width: 226, height: 36, href: "https://www.facebook.com/863062020700704", ariaLabel: "前往財團法人臺灣海洋保育與漁業永續基金會 Facebook（開新分頁）" },
+  { name: "華冠文理補習班", file: "huaguan.png", tag: "文理教育", shape: "square", width: 72, height: 68, href: "https://www.instagram.com/hgschool999/", ariaLabel: "前往華冠文理補習班 Instagram（開新分頁）" },
+  { name: "巴哥來了", file: "bago.png", tag: "網路行銷", shape: "round", width: 58, height: 58, href: "https://www.hcbtw.com", ariaLabel: "前往巴哥來了官方網站（開新分頁）" },
 ] as const;
 
 export const cases: CaseStudy[] = [{ slug: "case-placeholder", name: "案例內容準備中", category: "精選案例", tags: ["Strategy", "Content"], description: "案例將於取得公開授權並確認專案內容後更新。", placeholder: true }];
